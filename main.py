@@ -1,7 +1,7 @@
 """One Line From a Houseplant That Has Given Up.
 
 Draft thinking, kept with the entry. First draft was a thirsty plant begging for water; sad, but it had not given up yet.
-Revision is quieter: it stopped leaning, it read the sun's messages, and it cannot even photosynthesize a reply.
+Revision (second pass) is quieter: it stopped leaning, it read the sun's messages, and it cannot even photosynthesize a reply.
 
 Gate: 1 to 160 characters, one line. The audit layer
 (--selftest / --audit) re-derives length, anchors, word shape and a
